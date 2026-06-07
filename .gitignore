@@ -1,0 +1,14 @@
+# model weights - too large for GitHub (255MB), download separately
+# see distilbert_corona_sentiment/DOWNLOAD_MODEL.md for the link
+distilbert_corona_sentiment/model.safetensors
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# misc
+.DS_Store
