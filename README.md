@@ -18,11 +18,10 @@ It compares two models side by side:
 nlp-gpro/
 ├── app.py                              # Streamlit UI
 ├── README.md                           # This file
-├── system_development_section.docx     # System development report section (Fawwaz)
 ├── data-preprocessing/
-│   ├── NLP Preprocessing.ipynb        # Data collection & preprocessing (Iqbal)
+│   ├── NLP Preprocessing.ipynb        # Data collection & preprocessing 
 │   └── Kaggle Archive.zip             # Raw dataset (Corona NLP tweets)
-├── distilbert_corona_sentiment/        # Fine-tuned DistilBERT model (Iqmal)
+├── distilbert_corona_sentiment/        # Fine-tuned DistilBERT model 
 │   ├── config.json
 │   ├── label_map.json
 │   ├── model.safetensors
